@@ -1,8 +1,8 @@
-In order to run an instance on your system, you need to install `docker`, `docker-compose` and `npm` on your system. Once those dependancies are installed, you need to ask yourself what kind of instance you want to run ; is it a *development* environment, or a *production* one. If *production*, will it be only on localhost, or globbally available. Before digging into the installation process, make sure you've read the wiki entry about the [**managment script**](https://github.com/MesseBasseProduction/BeerCrackerz/wiki/Script-bc.sh). Now that you are all clear about how you will install BeerCrackerz, let's wee how to proceed. 
+In order to run an instance on your system, you need to install `docker`, `docker-compose` and `npm` on your system. Once those dependencies are installed, you need to ask yourself what kind of instance you want to run ; is it a *development* environment, or a *production* one. If *production*, will it be only on localhost, or globally available. Before digging into the installation process, make sure you've read the wiki entry about the [**management script**](https://github.com/MesseBasseProduction/BeerCrackerz/wiki/Script-bc.sh). Now that you are all clear about how you will install BeerCrackerz, let's see how to proceed. 
 
 Here is how the BeerCrackerz application works : it relies on an `.env` (created with `bc.sh`) that defines how to create and run the docker containers. When this file is defined, docker images must be fetched and built using those parameters. The app is then good to go live.
 
-Whatever the kind of environment you want to setup, please first run the two following commands : 
+Whichever type of environment you want to setup, please first run the two following commands : 
 
 - `$ git clone https://github.com/MesseBasseProduction/BeerCrackerz` to clone the source code on your system
 - `# chmod +x ./bc.sh` to give the managment script execution permission :
@@ -19,7 +19,7 @@ Aside from installing `docker`, `docker-compose` and `npm`, the development envi
 
 ## Production installation
 
-As we mentionned previously, there is two way to build a BeerCrackerz production environment ; local or not. Let's first see how to install BeerCrackerz to run on a production environment globally available.
+As we mentionned previously, there are two ways to build a BeerCrackerz production environment ; local or not. Let's first see how to install BeerCrackerz to run on a production environment globally available.
 
 ### Standard production
 
